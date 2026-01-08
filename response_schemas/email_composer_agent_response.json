@@ -1,0 +1,54 @@
+{
+  "agent_name": "Email Composer Agent",
+  "agent_id": "695fcb395e0239738a8364fb",
+  "agent_purpose": "assistant",
+  "description": "Returns email drafts with subject, body, tone, and send confirmation for Gmail integration",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "action": "string",
+      "subject": "string",
+      "body": "string",
+      "recipient": "string",
+      "tone": "string",
+      "send_confirmation": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "action": "draft",
+      "subject": "Sample Email Response",
+      "body": "Hello,\n\nThank you for reaching out. Please let me know how I can assist you further.\n\nBest regards,\n[Your Name]",
+      "recipient": "",
+      "tone": "professional",
+      "send_confirmation": ""
+    },
+    "metadata": {
+      "agent_name": "Email Composer Agent",
+      "timestamp": "2024-06-13T14:06:19Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T15:20:34.706703",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "action": "draft",
+      "subject": "Sample Email Response",
+      "body": "Hello,\n\nThank you for reaching out. Please let me know how I can assist you further.\n\nBest regards,\n[Your Name]",
+      "recipient": "",
+      "tone": "professional",
+      "send_confirmation": ""
+    },
+    "metadata": {
+      "agent_name": "Email Composer Agent",
+      "timestamp": "2024-06-13T14:06:19Z"
+    }
+  }
+}
